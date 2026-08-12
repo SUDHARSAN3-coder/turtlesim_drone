@@ -28,6 +28,7 @@ setup(
             "pose_subscriber = my_robot_controller.pose_subscriber:main",
             "turtle_controller = my_robot_controller.turtle_controller:main",
             "draw_drone_node = my_robot_controller.draw_drone_node:main",
+            "draw_drone_pid = my_robot_controller.draw_drone_pid:main",
         ],
     },
 )
